@@ -1,0 +1,69 @@
+sources:
+  attack:
+    version: "20.1"
+    format: STIX 2.1 JSON
+    url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json
+    sha256: 539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5
+    license: https://github.com/mitre-attack/attack-stix-data/blob/master/LICENSE.txt
+    notice: ATTACK-LICENSE.txt
+  capec:
+    version: "3.9"
+    format: XML
+    url: https://capec.mitre.org/data/xml/capec_v3.9.xml
+    sha256: 70279a2dff0cb0ad79e546adb07828335a704ad5210e047e09e986172fc9e34d
+    license: https://capec.mitre.org/about/termsofuse.html
+    notice: CAPEC-LICENSE.txt
+collection_date: "2026-12-13"
+corpus_version: p2-v0.1-draft
+tfidf:
+  analyzer: word
+  ngram_range: [1, 1]
+  lowercase: true
+  stop_words: null
+  min_df: 1
+  max_df: 1.0
+  use_idf: true
+  smooth_idf: true
+  sublinear_tf: false
+  norm: l2
+bm25: {k1: 1.5, b: 0.75}
+protocol:
+  warmup: 20
+  sessions: 5
+  top_k: [1, 3, 5, 10]
+  document_batch: 32
+  query_batch: 1
+  query_version: p2-v0.1-draft
+dense:
+  R2:
+    model: sentence-transformers/all-MiniLM-L6-v2
+    revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+    limit: 256
+    dimension: 384
+    pooling: mean
+    query_prefix: ""
+    license: apache-2.0
+  R3:
+    model: BAAI/bge-base-en-v1.5
+    revision: a5beb1e3e68b9ab74eb54cfd186867f64f240e1a
+    limit: 512
+    dimension: 768
+    pooling: cls
+    query_prefix: "Represent this sentence for searching relevant passages: "
+    license: mit
+  R4:
+    model: BAAI/bge-m3
+    revision: 5617a9f61b028005a4858fdac845db406aefb181
+    limit: 8192
+    dimension: 1024
+    pooling: cls
+    query_prefix: ""
+    license: mit
+  R5:
+    model: mixedbread-ai/mxbai-embed-large-v1
+    revision: b33106f585b9ce46904ad7443a3b52b7a63e231c
+    limit: 512
+    dimension: 1024
+    pooling: cls
+    query_prefix: "Represent this sentence for searching relevant passages: "
+    license: apache-2.0

@@ -1,0 +1,57 @@
+{
+  "version": "p2-v0.1-draft",
+  "sources": {
+    "attack": {
+      "version": "20.1",
+      "format": "STIX 2.1 JSON",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json",
+      "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+      "license": "https://github.com/mitre-attack/attack-stix-data/blob/master/LICENSE.txt",
+      "notice": "ATTACK-LICENSE.txt",
+      "counts": {
+        "total": 867,
+        "outside_selection": 607,
+        "inactive": 161,
+        "included": 99,
+        "detection": 99,
+        "mitigation": 95,
+        "excluded": 768
+      },
+      "detection_ratio": 1.0,
+      "mitigation_ratio": 0.9595959595959596,
+      "notice_sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e"
+    },
+    "capec": {
+      "version": "3.9",
+      "format": "XML",
+      "url": "https://capec.mitre.org/data/xml/capec_v3.9.xml",
+      "sha256": "70279a2dff0cb0ad79e546adb07828335a704ad5210e047e09e986172fc9e34d",
+      "license": "https://capec.mitre.org/about/termsofuse.html",
+      "notice": "CAPEC-LICENSE.txt",
+      "counts": {
+        "total": 615,
+        "outside_selection": 423,
+        "included": 133,
+        "detection": 17,
+        "mitigation": 94,
+        "inactive": 57,
+        "missing_description": 2,
+        "excluded": 482
+      },
+      "detection_ratio": 0.12781954887218044,
+      "mitigation_ratio": 0.706766917293233,
+      "notice_sha256": "025d7e18a763bf22bcde5b8788cf8046dd9b1571f55f1eaaf6f88219c6cf2aba"
+    }
+  },
+  "documents": 232,
+  "collection_date": "2026-12-13",
+  "collection_timezone": "Asia/Seoul",
+  "selection_sha256": "68dda5406e897860a2efaacd05672b8d1988d1da2daf8e3472b7d0e17c56e369",
+  "sha256": "688f1b17d4238d5a2a22105e289e8e36cf997c497da2ccb4dfdefef32cb8a2fa",
+  "words": {
+    "min": 42.0,
+    "p50": 243.0,
+    "p95": 510.5999999999999,
+    "max": 852.0
+  }
+}
