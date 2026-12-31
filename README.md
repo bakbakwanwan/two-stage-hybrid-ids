@@ -1,5 +1,7 @@
 # Two-Stage Hybrid IDS
 
+**English** · [한국어](README.ko.md)
+
 A network intrusion detection framework that sends selected flows from a LightGBM classifier to a language model. We evaluate whether retrieving cyber threat intelligence (CTI) improves the second decision and whether that decision improves the full pipeline.
 
 ## Verify the reported results
