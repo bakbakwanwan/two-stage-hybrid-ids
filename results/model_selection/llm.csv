@@ -1,0 +1,8 @@
+model,screened,follow_up,integrated,assessment
+Gemma-3-4B-it,True,False,False,Response format criterion unmet
+Gemma-3-12B-it,True,True,False,Evaluated after parser adjustment
+Qwen3-4B,True,True,True,Selected for integrated evaluation
+Qwen3-8B,True,True,False,Follow-up completed
+Qwen3-14B,True,True,False,Follow-up completed
+Qwen3.5-4B,True,True,False,Follow-up completed
+DeepSeek-R1-Distill-Qwen-7B,True,False,False,Response format criterion unmet

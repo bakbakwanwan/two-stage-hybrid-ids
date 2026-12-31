@@ -1,0 +1,5 @@
+llm_status,cti_status,n,improved,worsened
+UNKNOWN,UNKNOWN,222,0,0
+UNKNOWN,VALID,314,1,62
+VALID,UNKNOWN,678,329,3
+VALID,VALID,426,74,77

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="565" viewBox="0 0 1200 565" font-family="Arial, Malgun Gothic, 맑은 고딕, sans-serif" fill="#171717"><rect width="100%" height="100%" fill="white"/>
+<text x="12" y="32.75" font-size="25" text-anchor="start" fill="#171717" font-weight="700" xml:space="preserve">(a)  플로우 관측값을 이용한 CTI 검색</text>
+<rect x="13" y="84.0" width="206" height="80" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="116.0" y="117.05" font-size="23" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">TCP 플로우</text>
+<text x="116.0" y="147.0" font-size="20" text-anchor="middle" fill="#222222" font-weight="400" xml:space="preserve">SYN &gt; 0, ACK = 0</text>
+<polyline points="219.00,124.00 269.00,124.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="269,124 258.0429327162523,128.89312543671485 258.0429327162523,119.10687456328516"/>
+<rect x="269" y="84.0" width="399" height="80" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="468.5" y="117.05" font-size="23" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">검색 질의 생성</text>
+<text x="468.5" y="147.0" font-size="20" text-anchor="middle" fill="#222222" font-weight="400" xml:space="preserve">“SYN flags observed without ACK flags”</text>
+<polyline points="668.00,124.00 719.00,124.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="719,124 708.0429327162523,128.89312543671485 708.0429327162523,119.10687456328516"/>
+<rect x="719" y="84.0" width="174" height="80" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="806.0" y="117.05" font-size="23" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">BM25</text>
+<text x="806.0" y="147.0" font-size="20" text-anchor="middle" fill="#222222" font-weight="400" xml:space="preserve">문서 232건</text>
+<polyline points="893.00,124.00 949.00,124.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="949,124 938.0429327162523,128.89312543671485 938.0429327162523,119.10687456328516"/>
+<rect x="949" y="84" width="222" height="80" stroke="#171717" stroke-width="1.5" fill="white"/>
+<text x="1060" y="116.7" font-size="22" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">상위 문서 1건</text>
+<text x="1060" y="147.0" font-size="20" text-anchor="middle" fill="#171717" font-weight="400" xml:space="preserve">식별자 · 제목 · 본문</text>
+<text x="14" y="203.65" font-size="20" text-anchor="start" fill="#222222" font-weight="400" xml:space="preserve">검색 질의는 일부만 표시하였다. 검색 대상은 MITRE ATT&amp;CK 99건과 CAPEC 133건이다.</text>
+<text x="12" y="267.75" font-size="25" text-anchor="start" fill="#171717" font-weight="700" xml:space="preserve">(b)  동일한 플로우에 대한 두 입력 조건</text>
+<text x="16" y="360.05" font-size="23" text-anchor="start" fill="#171717" font-weight="400" xml:space="preserve">LLM 단독</text>
+<rect x="182" y="319" width="255" height="66" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="309" y="359.7" font-size="22" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">지시문 + 플로우 특성</text>
+<polyline points="437.00,352.00 708.00,352.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="708,352 697.0429327162523,356.89312543671485 697.0429327162523,347.10687456328515"/>
+<rect x="708" y="324.0" width="182" height="56" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="799.0" y="360.05" font-size="23" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">Qwen3-4B</text>
+<polyline points="890.00,352.00 952.00,352.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="952,352 941.0429327162523,356.89312543671485 941.0429327162523,347.10687456328515"/>
+<text x="1008" y="359.35" font-size="21" text-anchor="middle" fill="#171717" font-weight="400" xml:space="preserve">판정값</text>
+<text x="16" y="468.05" font-size="23" text-anchor="start" fill="#171717" font-weight="400" xml:space="preserve">CTI 증강</text>
+<rect x="182" y="427" width="255" height="66" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="309" y="467.7" font-size="22" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">지시문 + 플로우 특성</text>
+<rect x="437" y="427" width="171" height="66" stroke="#171717" stroke-width="1.6" fill="#f1f1f1"/>
+<text x="522" y="467.35" font-size="21" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">문서 및 지침</text>
+<polyline points="608.00,460.00 708.00,460.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="708,460 697.0429327162523,464.89312543671485 697.0429327162523,455.10687456328515"/>
+<rect x="708" y="432.0" width="182" height="56" stroke="#171717" stroke-width="1.6" fill="white"/>
+<text x="799.0" y="468.05" font-size="23" text-anchor="middle" fill="#171717" font-weight="700" xml:space="preserve">Qwen3-4B</text>
+<polyline points="890.00,460.00 952.00,460.00" stroke="#171717" stroke-width="1.7" fill="none"/>
+<polygon points="952,460 941.0429327162523,464.89312543671485 941.0429327162523,455.10687456328515"/>
+<text x="1008" y="467.35" font-size="21" text-anchor="middle" fill="#171717" font-weight="400" xml:space="preserve">판정값</text>
+<polyline points="1062.00,352.00 1076.00,352.00 1076.00,460.00 1062.00,460.00" stroke="#171717" stroke-width="1.6" fill="none"/>
+<text x="1136" y="396.35" font-size="21" text-anchor="middle" fill="#171717" font-weight="400" xml:space="preserve">표본별</text>
+<text x="1136" y="427.35" font-size="21" text-anchor="middle" fill="#171717" font-weight="400" xml:space="preserve">비교</text>
+<text x="14" y="541.65" font-size="20" text-anchor="start" fill="#222222" font-weight="400" xml:space="preserve">두 조건의 모델과 추론 설정은 동일하다. 검색 질의가 비어 있으면 CTI 증강 조건에서도 문서 없이 추론한다.</text></svg>

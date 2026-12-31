@@ -1,0 +1,69 @@
+LightGBM:
+  library: lightgbm
+  scale: none
+  params:
+    objective: binary
+    n_estimators: 300
+    learning_rate: 0.05
+    num_leaves: 31
+    max_depth: -1
+    min_child_samples: 20
+    subsample: 1.0
+    colsample_bytree: 1.0
+    deterministic: true
+    force_col_wise: true
+    verbosity: -1
+XGBoost:
+  library: xgboost
+  scale: none
+  params:
+    objective: binary:logistic
+    tree_method: hist
+    device: cpu
+    n_estimators: 300
+    learning_rate: 0.05
+    max_depth: 6
+    min_child_weight: 1
+    subsample: 1.0
+    colsample_bytree: 1.0
+RandomForest:
+  library: scikit-learn
+  scale: none
+  params:
+    n_estimators: 200
+    criterion: gini
+    max_features: sqrt
+    max_depth: null
+    min_samples_leaf: 1
+    bootstrap: true
+DecisionTree:
+  library: scikit-learn
+  scale: none
+  params:
+    criterion: gini
+    max_depth: null
+    min_samples_leaf: 1
+    splitter: best
+LogisticRegression:
+  library: scikit-learn
+  scale: standard
+  params:
+    solver: lbfgs
+    alpha: 1.0
+    l1_ratio: 0.0
+    max_iter: 2000
+    tol: 0.0001
+FT-Transformer:
+  library: rtdl-revisiting-models
+  scale: standard
+  params:
+    n_blocks: 2
+    lr: 0.0003
+    weight_decay: 0.01
+    batch_size: 512
+    epochs: 10
+  architecture: get_default_kwargs_by_n_blocks
+  optimizer: AdamW
+  loss: BCEWithLogitsLoss
+  precision: float32
+  device: cuda

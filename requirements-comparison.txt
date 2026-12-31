@@ -1,0 +1,4 @@
+-r requirements.txt
+xgboost==3.4.1
+rtdl-revisiting-models==0.0.2
+torch==2.14.1

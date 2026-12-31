@@ -1,4 +1,0 @@
--r requirements-win-cu130.lock
-lightgbm==4.7.0
-xgboost==3.4.1
-rtdl-revisiting-models==0.0.2

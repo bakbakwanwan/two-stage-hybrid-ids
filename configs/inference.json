@@ -1,0 +1,37 @@
+{
+  "model": "Qwen3-4B",
+  "quantization": "Q4_K_M",
+  "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+  "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "llama_cpp": "7b923e60af99239b876f33c192b736623ab573cf",
+  "context": 12288,
+  "seed": 42,
+  "prompt": {
+    "task": "network_flow_classification",
+    "instruction": "Classify the target flow using the supplied observations. Return only a JSON object with one label key. Null means unavailable.",
+    "labels": {
+      "BENIGN": "Normal network traffic",
+      "ATTACK": "Malicious network traffic",
+      "UNKNOWN": "Insufficient evidence to classify"
+    },
+    "units": {
+      "Protocol": "IP protocol number (1 ICMP, 6 TCP, 17 UDP)",
+      "time": "microseconds",
+      "rate": "per second"
+    },
+    "output": {
+      "format": "JSON",
+      "allowed_labels": [
+        "BENIGN",
+        "ATTACK",
+        "UNKNOWN"
+      ]
+    }
+  },
+  "generation": {
+    "temperature": 0,
+    "decoding": "greedy",
+    "retry": 0,
+    "max_output_tokens": 64
+  }
+}
